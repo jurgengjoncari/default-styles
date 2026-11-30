@@ -9,9 +9,9 @@
             --input-background-color: transparent;
             --surface-bg: var(--color-black);
 
-            --control-filled-bg: color-mix(in oklch, var(--color-white) var(--opacity-80), var(--background-color));
-            --control-filled-bg-hover: color-mix(in oklch, var(--control-filled-bg), var(--color-white) var(--opacity-18));
-            --control-filled-bg-active: color-mix(in oklch, var(--control-filled-bg), var(--color-black) var(--opacity-15));
+            --control-filled-bg: color-mix(in oklch, var(--color-white) var(--transparency-20), var(--background-color));
+            --control-filled-bg-hover: color-mix(in oklch, var(--control-filled-bg), var(--color-white) var(--transparency-80));
+            --control-filled-bg-active: color-mix(in oklch, var(--control-filled-bg), var(--color-black) var(--transparency-85));
             --filled-text-color: var(--color-black);
 
             --color: var(--color-white-alpha-70);

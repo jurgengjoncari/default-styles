@@ -10,12 +10,12 @@
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg), var(--color-white) var(--opacity-15));
+                background-color: color-mix(in oklch, var(--button-bg), var(--color-white) var(--transparency-85));
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg), var(--color-black) var(--opacity-15));
+                background-color: color-mix(in oklch, var(--button-bg), var(--color-black) var(--transparency-85));
             }
         }
 
@@ -25,12 +25,12 @@
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg), var(--color-white) var(--opacity-80));
+                background-color: color-mix(in oklch, var(--button-bg), var(--color-white) var(--transparency-20));
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg), var(--color-black) var(--opacity-10));
+                background-color: color-mix(in oklch, var(--button-bg), var(--color-black) var(--transparency-90));
             }
         }
 
@@ -41,12 +41,12 @@
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg) var(--opacity-15), transparent);
+                background-color: color-mix(in oklch, var(--button-bg) var(--transparency-85), transparent);
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg) var(--opacity-25), transparent);
+                background-color: color-mix(in oklch, var(--button-bg) var(--transparency-75), transparent);
             }
         }
 
