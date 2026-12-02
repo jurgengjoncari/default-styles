@@ -1,6 +1,6 @@
 @layer accessibility {
     input[type="color"]:focus-visible {
-        outline: var(--border-width-md) solid var(--primary-color);
-        outline-offset: 2px;
+        outline: var(--border-width-md) var(--border-style-solid) var(--primary-color);
+        outline-offset: var(--size-3xs);
     }
 }

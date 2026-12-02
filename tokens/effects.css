@@ -1,7 +1,7 @@
 @layer tokens {
     :root {
         /* Primitive Shadow Spread Scales */
-        --shadow-spread-none: 0;
+        --shadow-spread-0: 0;
         --shadow-spread-xs: 0.03125rem; /* 0.5px */
         --shadow-spread-sm: 0.0625rem; /* 1px */
         --shadow-spread-md: 0.125rem; /* 2px */
@@ -9,11 +9,17 @@
         --shadow-spread-xl: 0.25rem; /* 4px */
 
         /* Primitive Blur Scales (Fibonacci) */
-        --blur-none: 0;
+        --blur-0: 0;
         --blur-xs: 0.1875rem; /* 3px */
         --blur-sm: 0.3125rem; /* 5px */
         --blur-md: 0.5rem; /* 8px */
         --blur-lg: 0.8125rem; /* 13px */
         --blur-xl: 1.3125rem; /* 21px */
+
+        --duration-0: 0s;
+        --duration-xxs: 0.00001s;
+        --duration-xs: 0.12s;
+        --duration-sm: 0.2s;
+        --easing-standard: cubic-bezier(0.2, 0, 0.2, 1);
     }
 }

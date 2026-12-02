@@ -7,13 +7,13 @@
         ul,
         ol,
         menu {
-            margin: 0;
-            padding: 0;
+            margin: var(--size-0);
+            padding: var(--size-0);
             list-style: none;
         }
 
         li + li {
-            margin-block-start: 0;
+            margin-block-start: var(--size-0);
         }
     }
 }

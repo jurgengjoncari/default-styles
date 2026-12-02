@@ -11,7 +11,7 @@
         align-items: center;
         justify-content: flex-end;
         width: 100%;
-        min-height: var(--size-touch-target);
+        min-height: var(--size-xl);
     }
 
     .settings-panel__group {

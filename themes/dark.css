@@ -6,7 +6,7 @@
             /* Baseline Canvas & Surfaces (Pure black in dark mode when elevation is not applied) */
             --background-color: var(--color-black);
             --control-bg: var(--color-surface-fill);
-            --input-background-color: transparent;
+            --input-background-color: var(--color-transparent);
             --surface-bg: var(--color-black);
 
             --control-filled-bg: color-mix(in oklch, var(--color-white) var(--transparency-20), var(--background-color));
@@ -16,7 +16,7 @@
 
             --color: var(--color-white-alpha-70);
             --color-surface: var(--color-white);
-            --color-surface-fill: color-mix(in srgb, var(--color-surface) var(--color-surface-strength), transparent);
+            --color-surface-fill: color-mix(in srgb, var(--color-surface) var(--color-surface-strength), var(--color-transparent));
             --color-subtle: var(--color-white-alpha-40);
             --color-muted: var(--color-white-alpha-55);
             --color-emphasis: var(--color-white-alpha-90);
@@ -35,7 +35,7 @@
             --magenta-text: var(--color-magenta-400);
 
             /* Accent backgrounds (dark tints, pair with light text) */
-            --blue-bg: color-mix(in srgb, var(--primary-color) 25%, var(--color-black));
+            --blue-bg: color-mix(in srgb, var(--primary-color) var(--transparency-75), var(--color-black));
             --cyan-bg: var(--color-cyan-950);
             --green-bg: var(--color-green-950);
             --yellow-bg: var(--color-yellow-950);
@@ -57,17 +57,17 @@
 
             --background-color: var(--color-black);
             --control-bg: var(--color-surface-fill);
-            --input-background-color: transparent;
+            --input-background-color: var(--color-transparent);
             --surface-bg: var(--color-black);
 
-            --control-filled-bg: color-mix(in oklch, var(--color-white) 80%, var(--background-color));
-            --control-filled-bg-hover: color-mix(in oklch, var(--control-filled-bg), var(--color-white) 18%);
-            --control-filled-bg-active: color-mix(in oklch, var(--control-filled-bg), var(--color-black) 15%);
+            --control-filled-bg: color-mix(in oklch, var(--color-white) var(--transparency-20), var(--background-color));
+            --control-filled-bg-hover: color-mix(in oklch, var(--control-filled-bg), var(--color-white) var(--transparency-80));
+            --control-filled-bg-active: color-mix(in oklch, var(--control-filled-bg), var(--color-black) var(--transparency-85));
             --filled-text-color: var(--color-black);
 
             --color: var(--color-white-alpha-70);
             --color-surface: var(--color-white);
-            --color-surface-fill: color-mix(in srgb, var(--color-surface) var(--color-surface-strength), transparent);
+            --color-surface-fill: color-mix(in srgb, var(--color-surface) var(--color-surface-strength), var(--color-transparent));
             --color-subtle: var(--color-white-alpha-40);
             --color-muted: var(--color-white-alpha-55);
             --color-emphasis: var(--color-white-alpha-90);
@@ -83,7 +83,7 @@
             --red-text: var(--color-red-300);
             --magenta-text: var(--color-magenta-400);
 
-            --blue-bg: color-mix(in srgb, var(--primary-color) 25%, var(--color-black));
+            --blue-bg: color-mix(in srgb, var(--primary-color) var(--transparency-75), var(--color-black));
             --cyan-bg: var(--color-cyan-950);
             --green-bg: var(--color-green-950);
             --yellow-bg: var(--color-yellow-950);

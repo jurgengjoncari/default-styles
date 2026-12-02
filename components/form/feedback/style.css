@@ -1,10 +1,10 @@
 @layer component {
     .error,
     [role="alert"] {
-        border-left: var(--border-width-lg) solid var(--red-text);
+        border-left: var(--border-width-lg) var(--border-style-solid) var(--red-text);
         padding-block: var(--padding-surface-block);
         padding-inline: var(--padding-surface-inline);
-        margin: var(--size-md) 0;
+        margin: var(--size-md) var(--size-0);
         background-color: var(--red-bg);
         color: var(--red-text);
     }

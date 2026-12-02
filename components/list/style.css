@@ -7,13 +7,13 @@
     ul,
     ol,
     menu {
-        margin-block: 0 var(--size-md);
+        margin-block: var(--size-0) var(--size-md);
         padding-inline-start: var(--size-lg);
 
         ul,
         ol,
         menu {
-            margin-block: var(--size-xxs) 0;
+            margin-block: var(--size-xxs) var(--size-0);
         }
     }
 

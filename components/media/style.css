@@ -3,7 +3,7 @@
 
 @layer component {
     .inline {
-        height: 1em;
+        height: var(--size-md);
         vertical-align: middle;
     }
 }

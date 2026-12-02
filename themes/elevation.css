@@ -52,7 +52,7 @@
         --control-bg-hover: var(--surface-elevation-2);
         --control-bg-active: var(--surface-elevation--1);
         --input-background-color: var(--surface-elevation--1);
-        --surface-bg: color-mix(in srgb, var(--surface-elevation-3) var(--surface-elevation-opacity), transparent);
+        --surface-bg: color-mix(in srgb, var(--surface-elevation-3) var(--surface-elevation-opacity), var(--color-transparent));
 
         /* Control shadows */
         --control-shadow: var(--shadow-control);
@@ -86,7 +86,7 @@
         --shadow-control-unfilled-hover:
             0 0
             var(--shadow-control-blur)
-            var(--shadow-spread-none)
+            var(--shadow-spread-0)
             var(--shadow-color);
         --shadow-control-inset:
             inset
@@ -97,13 +97,13 @@
         --shadow-control-focus:
             0 0
             var(--blur-lg)
-            var(--shadow-spread-none)
+            var(--shadow-spread-0)
             var(--color-gray);
         --shadow-control-unfilled-active:
             inset
             0 0
             var(--shadow-control-blur)
-            var(--shadow-spread-none)
+            var(--shadow-spread-0)
             var(--shadow-color);
 
         --shadow-surface-blur: var(--blur-lg);
@@ -115,21 +115,21 @@
             var(--shadow-color-strong);
 
         /* Balanced filled surface (not harsh pitch black) */
-        --control-filled-bg: color-mix(in oklch, var(--color-neutral-900) 75%, var(--background-color));
-        --control-filled-bg-hover: color-mix(in oklch, var(--control-filled-bg), var(--color-white) 18%);
-        --control-filled-bg-active: color-mix(in oklch, var(--control-filled-bg), var(--color-black) 15%);
+        --control-filled-bg: color-mix(in oklch, var(--color-neutral-900) var(--transparency-25), var(--background-color));
+        --control-filled-bg-hover: color-mix(in oklch, var(--control-filled-bg), var(--color-white) var(--transparency-80));
+        --control-filled-bg-active: color-mix(in oklch, var(--control-filled-bg), var(--color-black) var(--transparency-85));
         --filled-text-color: var(--color-white);
 
         --color: var(--color-black-alpha-70);
         --color-surface: var(--color-black);
-        --color-surface-fill: color-mix(in srgb, var(--color-surface) var(--color-surface-strength), transparent);
+        --color-surface-fill: color-mix(in srgb, var(--color-surface) var(--color-surface-strength), var(--color-transparent));
         --dialog-surface-opacity: var(--surface-elevation-opacity);
         --color-subtle: var(--color-black-alpha-40);
         --color-muted: var(--color-black-alpha-55);
         --color-emphasis: var(--color-black-alpha-90);
         --outline-color: var(--color-black);
         --color-gray: var(--color-neutral-600);
-        --color-surface-strength: var(--color-surface-strength-control, 10%);
+        --color-surface-strength: var(--color-surface-strength-control, var(--transparency-90));
 
         --shadow-color: var(--color-black-alpha-25);
         --shadow-color-strong: var(--color-black-alpha-35);

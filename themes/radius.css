@@ -1,7 +1,7 @@
 @layer theme {
     :root {
         &[data-control-radius="none"] {
-            --radius-control: var(--radius-control-none);
+            --radius-control: var(--radius-0);
         }
 
         &[data-control-radius="xs"] {
@@ -29,7 +29,7 @@
         }
 
         &[data-surface-radius="none"] {
-            --radius-surface: var(--radius-surface-none);
+            --radius-surface: var(--radius-0);
         }
 
         &[data-surface-radius="xxs"] {

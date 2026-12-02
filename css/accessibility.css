@@ -4,9 +4,9 @@
         *,
         *::before,
         *::after {
-            animation-duration: 0.01ms !important;
+            animation-duration: var(--duration-xxs) !important;
             animation-iteration-count: 1 !important;
-            transition-duration: 0.01ms !important;
+            transition-duration: var(--duration-xxs) !important;
             scroll-behavior: auto !important;
         }
     }
@@ -15,9 +15,9 @@
     :root[data-default-styles-reduced-motion] *,
     :root[data-default-styles-reduced-motion] *::before,
     :root[data-default-styles-reduced-motion] *::after {
-        animation-duration: 0.01ms !important;
+        animation-duration: var(--duration-xxs) !important;
         animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+        transition-duration: var(--duration-xxs) !important;
         scroll-behavior: auto !important;
     }
 }
@@ -37,7 +37,7 @@
     /* Keyboard focus visibility — composable union of outline and elevation glow */
     :focus-visible:not(:invalid),
     .is-focused:not(:invalid) {
-        outline: var(--focus-outline, var(--border-width-md) solid var(--outline-color));
+        outline: var(--focus-outline, var(--border-width-md) var(--border-style-solid) var(--outline-color));
         outline-offset: var(--focus-outline-offset, var(--size-3xs));
         box-shadow: var(--focus-shadow, none);
     }
@@ -50,72 +50,72 @@
 
     /* Test WCAG text-spacing overrides against page content. */
     :root[data-default-styles-text-spacing] * {
-        line-height: 1.5 !important;
+        line-height: var(--line-height-medium) !important;
         letter-spacing: 0.12em !important;
         word-spacing: 0.16em !important;
     }
 
     :root[data-default-styles-text-spacing] p {
-        margin-block-end: 2em !important;
+        margin-block-end: calc(var(--size-lg) + var(--size-xs)) !important;
     }
 
     /* In-page equivalent of prefers-contrast: more for visual checks. */
     :root[data-default-styles-contrast="more"] {
-        --color: #000000 !important;
-        --color-subtle: #000000 !important;
-        --color-muted: #000000 !important;
-        --color-emphasis: #000000 !important;
-        --color-surface: #e0e0e0 !important;
-        --color-surface-fill: #e0e0e0 !important;
-        --color-surface-strength: 100% !important;
-        --background-color: #ffffff !important;
+        --color: var(--color-black) !important;
+        --color-subtle: var(--color-black) !important;
+        --color-muted: var(--color-black) !important;
+        --color-emphasis: var(--color-black) !important;
+        --color-surface: var(--color-neutral-200) !important;
+        --color-surface-fill: var(--color-neutral-200) !important;
+        --color-surface-strength: var(--transparency-0) !important;
+        --background-color: var(--color-white) !important;
     }
 
     :root[data-default-styles-contrast="more"][data-theme="dark"] {
-        --color: #ffffff !important;
-        --color-subtle: #ffffff !important;
-        --color-muted: #ffffff !important;
-        --color-emphasis: #ffffff !important;
-        --color-surface: #333333 !important;
-        --color-surface-fill: #333333 !important;
-        --color-surface-strength: 100% !important;
-        --background-color: #000000 !important;
+        --color: var(--color-white) !important;
+        --color-subtle: var(--color-white) !important;
+        --color-muted: var(--color-white) !important;
+        --color-emphasis: var(--color-white) !important;
+        --color-surface: var(--color-neutral-800) !important;
+        --color-surface-fill: var(--color-neutral-800) !important;
+        --color-surface-strength: var(--transparency-0) !important;
+        --background-color: var(--color-black) !important;
     }
 /* High Contrast Mode Support */
     @media (prefers-contrast: more) {
         :root {
-            --color: #000000;
-            --color-subtle: #000000;
-            --color-muted: #000000;
-            --color-emphasis: #000000;
-            --color-surface: #e0e0e0;
-            --color-surface-fill: #e0e0e0;
-            --color-surface-strength: 100%;
-            --background-color: #ffffff;
+            --color: var(--color-black);
+            --color-subtle: var(--color-black);
+            --color-muted: var(--color-black);
+            --color-emphasis: var(--color-black);
+            --color-surface: var(--color-neutral-200);
+            --color-surface-fill: var(--color-neutral-200);
+            --color-surface-strength: var(--transparency-0);
+            --background-color: var(--color-white);
         }
 
         :root[data-theme="dark"] {
-            --color: #ffffff;
-            --color-subtle: #ffffff;
-            --color-muted: #ffffff;
-            --color-emphasis: #ffffff;
-            --color-surface: #333333;
-            --color-surface-fill: #333333;
-            --color-surface-strength: 100%;
-            --background-color: #000000;
+            --color: var(--color-white);
+            --color-subtle: var(--color-white);
+            --color-muted: var(--color-white);
+            --color-emphasis: var(--color-white);
+            --color-surface: var(--color-neutral-800);
+            --color-surface-fill: var(--color-neutral-800);
+            --color-surface-strength: var(--transparency-0);
+            --background-color: var(--color-black);
         }
     }
 
     @media (prefers-contrast: more) and (prefers-color-scheme: dark) {
         :root:not([data-theme]) {
-            --color: #ffffff;
-            --color-subtle: #ffffff;
-            --color-muted: #ffffff;
-            --color-emphasis: #ffffff;
-            --color-surface: #333333;
-            --color-surface-fill: #333333;
-            --color-surface-strength: 100%;
-            --background-color: #000000;
+            --color: var(--color-white);
+            --color-subtle: var(--color-white);
+            --color-muted: var(--color-white);
+            --color-emphasis: var(--color-white);
+            --color-surface: var(--color-neutral-800);
+            --color-surface-fill: var(--color-neutral-800);
+            --color-surface-strength: var(--transparency-0);
+            --background-color: var(--color-black);
         }
     }
 
@@ -127,9 +127,9 @@
         padding: 0;
         margin: -1px;
         overflow: hidden;
-        clip: rect(0, 0, 0, 0);
+        clip: rect(var(--size-0), var(--size-0), var(--size-0), var(--size-0));
         white-space: nowrap;
-        border-width: 0;
+        border-width: var(--border-width-0);
     }
 
     /* Keep readable line lengths */

@@ -74,13 +74,17 @@ Apply these directly to native elements to switch their visual archetype:
 ## Project structure
 
 - css/style.css is the complete stylesheet entry point used by the demo and package.
-- App-wide tokens, reset, normalization, accessibility, and print rules live at the root of css/. Shared theme rules live in css/themes/. Surface-specific elevation and outline variants live alongside the surface component; body defaults are in css/style.css.
+- Design tokens live in the top-level `tokens/` folder. Edit `tokens/colors.css` for the palette; `themes/theme.css` and `themes/dark.css` assign those palette colors to light and dark roles. Reset, normalization, accessibility, and print rules live in `css/`; shared theme rules live in `themes/`. Surface-specific elevation and outline variants live alongside the surface component; body defaults are in `css/style.css`.
 - Component folders live under components/. Each component keeps its style.css with a separate normalize.css when it needs component-specific normalization. A component may also have an accessibility.css for rules specific to that component. Typography is grouped under components/typography/, with heading, link, code, blockquote, and separator subcomponents. Cascade layers order reset, normalization, tokens, theme, base, shared, component, accessibility, and print. App/demo styles remain unlayered so they can override the library.
 - Related components are nested by context: button styles are under components/form/button/, and the floating panel and appearance settings are under components/dialog/.
 - index.css forwards to css/style.css to preserve the package stylesheet entry point.
 - index.html is a demo page for checking the baseline and developing styles.
 
 The shared styles apply to semantic elements and common control types. Add classes for your app's own visual design and for optional composed patterns; the demo's appearance controls are only for testing.
+
+### Changing design values
+
+Edit `tokens/colors.css` for the palette; use `tokens/spacing.css`, `tokens/typography.css`, `tokens/borders.css`, `tokens/effects.css`, and `tokens/opacity.css` for the shared scales. Theme files map those primitives to light and dark roles, while component styles should consume them with `var(...)`. Primitive values belong in `tokens/`; keep CSS syntax and structural values (such as `display: grid`, grid coordinates, content strings, and media-query thresholds) in the stylesheets.
 
 ## Tokens and classes
 
@@ -104,6 +108,7 @@ Custom properties used by the styles (including component and demo properties), 
   - `color-muted`
   - `outline-color`
   - `dialog-backdrop-color`
+  - `color-transparent`
 
 </blockquote>
 </details>
@@ -114,7 +119,9 @@ Custom properties used by the styles (including component and demo properties), 
 
   - `color-neutral-50`
   - `color-neutral-100`
+  - `color-neutral-200`
   - `color-neutral-600`
+  - `color-neutral-800`
   - `color-neutral-900`
   - `color-neutral-950`
 
@@ -193,7 +200,7 @@ Custom properties used by the styles (including component and demo properties), 
 
 <blockquote>
 
-The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%` steps. On the transparent side, names state the complementary transparency amount: `--transparency-90` is `10%` opacity. On the opaque side, names state the opacity amount: `--opacity-60` is `60%`. The midpoint is `--semi` (`50%`). These values can be used directly in CSS colors, for example `rgb(0 0 0 / var(--transparency-90))`.
+The transparency scale is defined in `tokens/opacity.css`. The suffix describes the complementary transparency amount: `--transparency-100` is fully transparent and `--transparency-0` is fully opaque. These values can be used directly in CSS colors, for example `rgb(0 0 0 / var(--transparency-90))`.
 
 </blockquote>
 </details>
@@ -265,7 +272,7 @@ The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%
 
 <blockquote>
 
-  - `size-none`
+  - `size-0`
   - `size-3xs`
   - `size-xxs`
   - `size-xs`
@@ -274,7 +281,6 @@ The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%
   - `size-lg`
   - `size-xl`
   - `size-xxl`
-  - `size-touch-target`
 
 </blockquote>
 </details>
@@ -305,7 +311,7 @@ The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%
 
 <blockquote>
 
-  - `border-width-none` (`0px`)
+  - `border-width-0` (`0`)
   - `border-width-xs` (`0.5px`)
   - `border-width-sm` (`1px`)
   - `border-width-md` (`2px`)
@@ -329,14 +335,14 @@ The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%
 
 <blockquote>
 
-  - `radius-control-none`
+  - `radius-0`
   - `radius-control-xs`
   - `radius-control-s`
   - `radius-control-md`
   - `radius-control-lg`
   - `radius-control-xl`
   - `radius-control-round`
-  - `radius-surface-none`
+  - `radius-surface-xxs`
   - `radius-surface-xs`
   - `radius-surface-s`
   - `radius-surface-md`
@@ -362,6 +368,11 @@ The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%
 <blockquote>
 
   - `component-transition-duration`
+  - `duration-0`
+  - `duration-xxs`
+  - `duration-xs`
+  - `duration-sm`
+  - `easing-standard`
   - `frosty-glass`
   - `interaction-hover`
   - `interaction-active`
@@ -382,13 +393,13 @@ The opacity scale runs from `--transparent` (`0%`) to `--opaque` (`100%`) in `5%
   - `shadow-color-strong`
   - `shadow-control-hover-blur`
   - `shadow-control-hover-spread`
-  - `shadow-spread-none`
+  - `shadow-spread-0`
   - `shadow-spread-xs`
   - `shadow-spread-sm`
   - `shadow-spread-md`
   - `shadow-spread-lg`
   - `shadow-spread-xl`
-  - `blur-none`
+  - `blur-0`
   - `blur-xs`
   - `blur-sm`
   - `blur-md`

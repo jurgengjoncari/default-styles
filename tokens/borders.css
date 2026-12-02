@@ -1,6 +1,6 @@
 @layer tokens {
     :root {
-        --radius-control-none: 0;
+        --radius-0: 0;
         --radius-control-xs: 0.125em;
         --radius-control-s: 0.25em;
         --radius-control-md: 0.375em;
@@ -8,7 +8,6 @@
         --radius-control-xl: 1em;
         --radius-control-round: 9999px;
 
-        --radius-surface-none: 0;
         --radius-surface-xxs: 0.25rem;
         --radius-surface-xs: 0.375rem;
         --radius-surface-s: 0.625rem;
@@ -17,7 +16,7 @@
         --radius-surface-xl: 2.625rem;
         --radius-surface-xxl: 4.25rem;
 
-        --border-width-none: 0px;
+        --border-width-0: 0;
         --border-width-xs: 0.5px;
         --border-width-sm: 1px;
         --border-width-md: 2px;

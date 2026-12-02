@@ -8,6 +8,7 @@
     "README.md",
     "assets",
     "css",
+    "tokens",
     "components",
     "examples",
     "js/utilities"
@@ -15,8 +16,8 @@
   "exports": {
     "./style.css": "./css/style.css",
     "./appearance-settings": "./components/dialog/floating-panel/appearance-settings/index.js",
-    "./css/tokens.css": "./css/tokens/tokens.css",
-    "./css/tokens.json": "./css/tokens/tokens.json",
+    "./css/tokens.css": "./tokens/tokens.css",
+    "./css/tokens.json": "./tokens/tokens.json",
     "./css/*": "./css/*",
     "./js/utilities/*": "./js/utilities/*",
     "./js/components/appearance-settings.js": "./components/dialog/floating-panel/appearance-settings/index.js",

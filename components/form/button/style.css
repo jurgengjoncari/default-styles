@@ -8,15 +8,14 @@
     input[type="reset"],
     input[type="submit"] {
         border-radius: var(--radius-control);
-        border: var(--control-border-width, 0) solid var(--control-border-color, transparent);
+        border: var(--control-border-width, var(--border-width-0)) var(--border-style-solid) var(--control-border-color, var(--color-transparent));
         background-color: color-mix(var(--color), var(--transparency-90));
-        /* background-color: var(var(--color), color-mix(in oklch, var(--color) var(--transparency-80), transparent)); */
         background-clip: padding-box;
         box-shadow: var(--button-shadow, var(--control-shadow));
         backdrop-filter: var(--control-backdrop-filter, none);
         transform-origin: center;
         transform: var(--control-transform, var(--scale));
-        transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease;
+        transition: background-color var(--duration-sm) ease, border-color var(--duration-sm) ease, box-shadow var(--duration-sm) ease, transform var(--duration-xs) ease;
 
         /* Hover States (Relative lighter shade & tactile expansion) */
         &:not(:disabled):hover,
@@ -29,43 +28,43 @@
         /* Active / Pressed States (Relative deeper shade & tactile depression) */
         &:not(:disabled):active,
         &.is-active:not(:disabled) {
-            background-color: var(--button-bg-active, color-mix(in oklch, var(--button-bg), var(--color-black) 12%));
+            background-color: var(--button-bg-active, color-mix(in oklch, var(--button-bg), var(--color-black) var(--transparency-90)));
             box-shadow: var(--button-shadow-active, var(--control-shadow-active));
             transform: var(--control-transform-active, var(--scale-smaller));
         }
 
         &.is-transparent {
-            --current-button-bg: transparent;
-            background-color: transparent;
+            --current-button-bg: var(--color-transparent);
+            background-color: var(--color-transparent);
             border: none;
             box-shadow: none;
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-90), transparent);
+                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-90), var(--color-transparent));
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-80), transparent);
+                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-80), var(--color-transparent));
             }
         }
 
         &.is-outline {
-            --current-button-bg: transparent;
-            background-color: transparent;
+            --current-button-bg: var(--color-transparent);
+            background-color: var(--color-transparent);
             box-shadow: none;
             border-width: var(--border-control-width, var(--border-width-sm));
             border-color: var(--control-border-color, var(--color-subtle));
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-90), transparent);
+                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-90), var(--color-transparent));
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-80), transparent);
+                background-color: color-mix(in oklch, var(--color-emphasis) var(--transparency-80), var(--color-transparent));
             }
         }
 
@@ -77,18 +76,18 @@
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: var(--button-bg-hover, color-mix(in oklch, var(--current-button-bg), var(--color-white) 18%));
+                background-color: var(--button-bg-hover, color-mix(in oklch, var(--current-button-bg), var(--color-white) var(--transparency-80)));
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: var(--button-bg-active, color-mix(in oklch, var(--current-button-bg), var(--color-black) 15%));
+                background-color: var(--button-bg-active, color-mix(in oklch, var(--current-button-bg), var(--color-black) var(--transparency-85)));
             }
         }
     }
 
     /* Utility class variant for non-button elements */
     .is-outline:not(button) {
-        border: var(--border-control-width, var(--border-width-xs)) solid color-mix(in srgb, var(--color) 85%, transparent);
+        border: var(--border-control-width, var(--border-width-xs)) var(--border-style-solid) color-mix(in srgb, var(--color) var(--transparency-15), var(--color-transparent));
     }
 }

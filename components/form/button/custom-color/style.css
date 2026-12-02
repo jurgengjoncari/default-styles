@@ -1,10 +1,10 @@
 @layer variant {
     .button--custom-color {
-        transition: background-color 0.2s ease, color 0.2s ease, transform 0.12s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.2s ease;
+        transition: background-color var(--duration-sm) ease, color var(--duration-sm) ease, transform var(--duration-xs) var(--easing-standard), box-shadow var(--duration-sm) ease;
 
         &.is-filled {
             /* Lower the resting light/saturation slightly so hover can reach full brilliance */
-            --current-button-bg: color-mix(in oklch, var(--button-bg) 85%, var(--background-color));
+            --current-button-bg: color-mix(in oklch, var(--button-bg) var(--transparency-15), var(--background-color));
             background-color: var(--current-button-bg);
             color: var(--button-text);
 
@@ -41,17 +41,17 @@
 
             &:not(:disabled):hover,
             &.is-hovered:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg) var(--transparency-85), transparent);
+                background-color: color-mix(in oklch, var(--button-bg) var(--transparency-85), var(--color-transparent));
             }
 
             &:not(:disabled):active,
             &.is-active:not(:disabled) {
-                background-color: color-mix(in oklch, var(--button-bg) var(--transparency-75), transparent);
+                background-color: color-mix(in oklch, var(--button-bg) var(--transparency-75), var(--color-transparent));
             }
         }
 
         &:disabled {
-            opacity: 0.55;
+            opacity: var(--transparency-45);
         }
     }
 }

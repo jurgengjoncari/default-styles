@@ -16,10 +16,10 @@
         /* Baseline Canvas & Surfaces (Pure white in light mode when elevation is not applied) */
         --background-color: var(--color-white);
         --control-bg: var(--color-surface-fill);
-        --input-background-color: transparent;
+        --input-background-color: var(--color-transparent);
         --surface-bg: var(--color-white);
 
-        --frosty-glass: blur(1.3125rem);
+        --frosty-glass: blur(var(--blur-xl));
 
         /* Accent text (WCAG AA 4.5:1+ on white) */
         --blue-text: var(--primary-text-light);
@@ -30,7 +30,7 @@
         --magenta-text: var(--color-magenta-800);
 
         /* Accent backgrounds (pair with dark text) */
-        --blue-bg: color-mix(in srgb, var(--primary-color) 15%, var(--color-white));
+        --blue-bg: color-mix(in srgb, var(--primary-color) var(--transparency-85), var(--color-white));
         --cyan-bg: var(--color-cyan-100);
         --green-bg: var(--color-green-100);
         --yellow-bg: var(--color-yellow-100);
@@ -50,12 +50,12 @@
 
         .is-transparent,
         .is-outline {
-            --color-surface-strength: 0%;
+            --color-surface-strength: var(--transparency-100);
         }
 
         .is-filled {
             --color-surface: var(--color-emphasis);
-            --color-surface-strength: 100%;
+            --color-surface-strength: var(--transparency-0);
             color: var(--background-color);
         }
     }

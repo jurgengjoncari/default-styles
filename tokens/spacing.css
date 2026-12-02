@@ -1,6 +1,6 @@
 @layer tokens {
     :root {
-        --size-none: 0;
+        --size-0: 0;
         --size-3xs: 0.125em;
         --size-xxs: 0.25em;
         --size-xs: 0.375em;

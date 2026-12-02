@@ -14,11 +14,11 @@
     select,
     textarea,
     .input {
-        border: var(--control-border-width, 0) solid var(--control-border-color, transparent);
+        border: var(--control-border-width, var(--border-width-0)) var(--border-style-solid) var(--control-border-color, var(--color-transparent));
         border-radius: var(--radius-control);
-        background-color: var(--input-background-color, transparent);
+        background-color: var(--input-background-color, var(--color-transparent));
         box-shadow: var(--control-shadow-inset, none);
-        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        transition: border-color var(--duration-sm) ease, box-shadow var(--duration-sm) ease;
     }
 
     input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="number"]):not([type="range"]),
@@ -37,7 +37,7 @@
 
     input[type="checkbox"]:disabled,
     input[type="radio"]:disabled {
-        opacity: 0.5;
+        opacity: var(--transparency-50);
         cursor: not-allowed;
     }
 

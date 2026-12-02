@@ -2,7 +2,7 @@
     /* Text semantics */
     abbr[title] {
         border-bottom: none;
-        text-decoration: underline dotted;
+        text-decoration: underline var(--border-style-dotted);
     }
 
     b,
@@ -11,13 +11,13 @@
     }
 
     small {
-        font-size: 80%;
+        font-size: var(--font-size-sm);
     }
 
     sub,
     sup {
-        font-size: 75%;
-        line-height: 0;
+        font-size: var(--font-size-sm);
+        line-height: 1;
         position: relative;
         vertical-align: baseline;
     }

@@ -1,4 +1,4 @@
-import tokens from '../../../../css/tokens/tokens.json' with { type: 'json' };
+import tokens from '../../../../tokens/tokens.json' with { type: 'json' };
 import { getAccessibleAccent, getContrastingTextColor } from '../../../../js/utilities/color/contrast.js';
 import { mix } from '../../../../js/utilities/color/mix.js';
 import {
@@ -126,7 +126,7 @@ function updateCssVariable(control, panel, variable, unit) {
 function updateControlBorder(control) {
     root.style.setProperty(
         '--border-control-width',
-        control.checked ? 'var(--border-width-xs)' : 'var(--border-width-none)'
+        control.checked ? 'var(--border-width-xs)' : 'var(--border-width-0)'
     );
 }
 
@@ -163,10 +163,12 @@ function updateControlPadding(control) {
 }
 
 function getRadiusTokenSize(token, rootFontSize) {
-    const value = Number.parseFloat(token.value);
-    return token.value.endsWith('em') || token.value.endsWith('rem')
-        ? value * rootFontSize
-        : value;
+    const property = token.value.slice(4, -1);
+    const value = getComputedStyle(root).getPropertyValue(property).trim();
+    const size = Number.parseFloat(value);
+    return value.endsWith('em') || value.endsWith('rem')
+        ? size * rootFontSize
+        : size;
 }
 
 function updateRadius(control, panel, role) {
@@ -175,7 +177,7 @@ function updateRadius(control, panel, role) {
         return;
     }
 
-    root.style.setProperty(`--radius-${role}`, `var(--radius-${role}-${token.label})`);
+    root.style.setProperty(`--radius-${role}`, token.value);
     control.setAttribute('aria-valuetext', token.label);
     setOutput(panel, control.id, token.label);
 }

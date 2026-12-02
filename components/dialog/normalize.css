@@ -7,10 +7,10 @@
         display: block;
         position: fixed;
         margin: auto;
-        inset-block-start: 0;
-        inset-block-end: 0;
-        inset-inline-start: 0;
-        inset-inline-end: 0;
+        inset-block-start: var(--size-0);
+        inset-block-end: var(--size-0);
+        inset-inline-start: var(--size-0);
+        inset-inline-end: var(--size-0);
         width: fit-content;
         height: fit-content;
     }

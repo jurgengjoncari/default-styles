@@ -1,6 +1,6 @@
 @layer normalize {
     [type="file"] {
-        border: 0;
+        border: var(--border-width-0);
         height: auto;
         appearance: auto;
         -webkit-appearance: auto;

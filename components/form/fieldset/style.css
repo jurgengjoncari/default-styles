@@ -2,7 +2,7 @@
 
 @layer component {
     fieldset {
-        border: var(--surface-border-width, 0) solid var(--surface-border-color, transparent);
+        border: var(--surface-border-width, var(--border-width-0)) var(--border-style-solid) var(--surface-border-color, var(--color-transparent));
         border-radius: var(--radius-surface);
         padding-block: var(--padding-surface-block);
         padding-inline: var(--padding-surface-inline);

@@ -17,16 +17,16 @@
         align-self: end;
         display: grid;
         place-items: center;
-        width: var(--size-touch-target);
-        height: var(--size-touch-target);
+        width: var(--size-xl);
+        height: var(--size-xl);
         padding-block: var(--padding-surface-block);
         padding-inline: var(--padding-surface-inline);
         cursor: grab;
-        opacity: 1;
-        transform: scale(1);
+        opacity: var(--transparency-0);
+        transform: var(--scale);
         transform-origin: bottom right;
         visibility: visible;
-        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s;
+        transition: opacity var(--duration-sm) ease, transform var(--duration-sm) ease, visibility var(--duration-0);
         pointer-events: auto;
         touch-action: none;
     }
@@ -53,28 +53,28 @@
         max-height: calc(100vh - 2 * var(--size-md));
         padding: var(--size-sm);
         overflow-y: auto;
-        opacity: 0;
+        opacity: var(--transparency-100);
         pointer-events: none;
-        transform: scale(0.8);
+        transform: var(--scale-smallest);
         transform-origin: bottom right;
         visibility: hidden;
-        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s;
+        transition: opacity var(--duration-sm) ease, transform var(--duration-sm) ease, visibility var(--duration-0) linear var(--duration-sm);
     }
 
     .floating-panel.is-open .floating-panel__content {
-        opacity: 1;
+        opacity: var(--transparency-0);
         pointer-events: auto;
-        transform: scale(1);
+        transform: var(--scale);
         visibility: visible;
-        transition-delay: 0s;
+        transition-delay: var(--duration-0);
     }
 
     .floating-panel.is-open .floating-panel__trigger {
-        opacity: 0;
+        opacity: var(--transparency-100);
         pointer-events: none;
-        transform: scale(0.8);
+        transform: var(--scale-smallest);
         visibility: hidden;
-        transition-delay: 0s, 0s, 0.2s;
+        transition-delay: var(--duration-0), var(--duration-0), var(--duration-sm);
     }
 
     .floating-panel__header {
@@ -83,7 +83,7 @@
         justify-content: space-between;
         width: 100%;
         padding-block-end: var(--size-xs);
-        border-block-end: var(--border-width-sm) solid var(--surface-border-color, var(--color-subtle));
+        border-block-end: var(--border-width-sm) var(--border-style-solid) var(--surface-border-color, var(--color-subtle));
         cursor: grab;
         touch-action: none;
         user-select: none;
@@ -95,6 +95,6 @@
 
     .floating-panel__trigger,
     .floating-panel__content {
-        transition-duration: var(--component-transition-duration, 0.2s);
+        transition-duration: var(--component-transition-duration, var(--duration-sm));
     }
 }

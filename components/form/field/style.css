@@ -5,7 +5,7 @@
         align-items: center;
         gap: var(--size-xs);
         width: 100%;
-        border: 0;
+        border: var(--border-width-0);
         padding: 0;
         margin: 0;
         font-size: var(--font-size-sm);
@@ -63,7 +63,7 @@
 
     @media (max-width: 480px) {
         .form-field {
-            font-size: 12px;
+            font-size: var(--font-size-sm);
         }
     }
 }

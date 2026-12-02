@@ -3,14 +3,14 @@
     @media print {
         :root {
             color-scheme: light;
-            --background-color: #ffffff;
-            --color: #000000;
-            --color-emphasis: #000000;
-            --color-subtle: #666666;
-            --color-muted: #444444;
-            --color-surface: #f0f0f0;
-            --color-surface-fill: #f0f0f0;
-            --color-surface-strength: 100%;
+            --background-color: var(--color-white);
+            --color: var(--color-black);
+            --color-emphasis: var(--color-black);
+            --color-subtle: var(--color-neutral-600);
+            --color-muted: var(--color-neutral-800);
+            --color-surface: var(--color-neutral-50);
+            --color-surface-fill: var(--color-neutral-50);
+            --color-surface-strength: var(--transparency-0);
         }
 
         .skip-to-main,
