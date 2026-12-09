@@ -5,6 +5,7 @@
 
             /* Baseline Canvas & Surfaces (Pure black in dark mode when elevation is not applied) */
             --background-color: var(--color-black);
+            --control-tint-color: var(--color-white);
             --control-bg: var(--color-surface-fill);
             --input-background-color: var(--color-transparent);
             --surface-bg: var(--color-black);
@@ -56,6 +57,7 @@
             color-scheme: dark;
 
             --background-color: var(--color-black);
+            --control-tint-color: var(--color-white);
             --control-bg: var(--color-surface-fill);
             --input-background-color: var(--color-transparent);
             --surface-bg: var(--color-black);

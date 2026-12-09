@@ -15,6 +15,7 @@
 
         /* Baseline Canvas & Surfaces (Pure white in light mode when elevation is not applied) */
         --background-color: var(--color-white);
+        --control-tint-color: var(--color-black);
         --control-bg: var(--color-surface-fill);
         --input-background-color: var(--color-transparent);
         --surface-bg: var(--color-white);

@@ -7,9 +7,14 @@
     input[type="button"],
     input[type="reset"],
     input[type="submit"] {
+        --button-tint-color: var(--control-tint-color);
+        --button-background-opacity: 10%;
+        --button-background-opacity-hover: 20%;
+        --button-background-opacity-active: 25%;
+
         border-radius: var(--radius-control);
         border: var(--control-border-width, var(--border-width-0)) var(--border-style-solid) var(--control-border-color, var(--color-transparent));
-        background-color: color-mix(var(--color), var(--transparency-90));
+        background-color: color-mix(in srgb, var(--button-tint-color) var(--button-background-opacity), transparent);
         background-clip: padding-box;
         box-shadow: var(--button-shadow, var(--control-shadow));
         backdrop-filter: var(--control-backdrop-filter, none);
@@ -20,7 +25,7 @@
         /* Hover States (Relative lighter shade & tactile expansion) */
         &:not(:disabled):hover,
         &.is-hovered:not(:disabled) {
-            background-color: color-mix(var(--color) var(--transparency-80));
+            background-color: color-mix(in srgb, var(--button-tint-color) var(--button-background-opacity-hover), transparent);
             box-shadow: var(--button-shadow-hover, var(--control-shadow-hover));
             transform: var(--control-transform-hover, var(--scale-bigger));
         }
@@ -28,7 +33,7 @@
         /* Active / Pressed States (Relative deeper shade & tactile depression) */
         &:not(:disabled):active,
         &.is-active:not(:disabled) {
-            background-color: var(--button-bg-active, color-mix(in oklch, var(--button-bg), var(--color-black) var(--transparency-90)));
+            background-color: var(--button-bg-active, color-mix(in srgb, var(--button-tint-color) var(--button-background-opacity-active), transparent));
             box-shadow: var(--button-shadow-active, var(--control-shadow-active));
             transform: var(--control-transform-active, var(--scale-smaller));
         }
